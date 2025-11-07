@@ -1,0 +1,15 @@
+{
+    "name": "8Puzzle",
+    "short_name": "8Puzzle",
+    "start_url": "index.html",
+    "display": "fullscreen",
+    "background_color": "#231F20",
+    "theme_color": "#000",
+    "description": "IA - Proyecto A1 Puzzle 8 con A *_ Andrea Marcela Cáceres Avitia",
+    "icons": [{
+      "src": "TemplateData/icons/unity-logo-dark.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }]
+  }
